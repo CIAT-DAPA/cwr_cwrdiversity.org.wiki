@@ -1,1 +1,1 @@
-Welcome to the cwr_cwrdiversity.org wiki!
+Welcome to the (cwrdiversity.org)[http://www.cwrdiversity.org] wiki!
