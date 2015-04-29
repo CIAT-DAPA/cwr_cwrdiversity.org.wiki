@@ -1,1 +1,1 @@
-Documented by Steven Sotelo
+Documented by [Steven Sotelo](https://www.github.com/stevensotelo)
